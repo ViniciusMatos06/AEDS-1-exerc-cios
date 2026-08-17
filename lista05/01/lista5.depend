@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1759807232 source:c:\users\vinic\documents\lista5\main.c
+	<stdio.h>
+	<stdlib.h>
+
