@@ -1,0 +1,5 @@
+=== Estatísticas da Categoria: Alimentos ===
+1. Quantidade de Tipos de Produtos: 5
+2. Preço Total (Soma dos preços individuais): R$ 37.73
+3. Preço Médio: R$ 7.55
+4. Quantidade Total em Estoque: 870 unidades

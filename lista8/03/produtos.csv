@@ -1,0 +1,16 @@
+ID_Produto,Nome,Categoria,Preco,Quantidade
+101,Smartphone X,Eletronicos,1500.00,50
+102,Notebook A,Eletronicos,3200.50,15
+103,Televisão 4K,Eletronicos,2599.99,30
+201,Arroz Tipo 1,Alimentos,5.49,200
+202,Feijão Preto,Alimentos,8.99,150
+203,Macarrão,Alimentos,3.50,300
+204,Leite Integral,Alimentos,4.00,180
+301,Sabão em Pó,Limpeza,12.90,90
+302,Detergente,Limpeza,2.50,250
+303,Água Sanitária,Limpeza,6.15,110
+104,Fone Bluetooth,Eletronicos,199.90,75
+205,Azeite Extra,Alimentos,15.75,40
+304,Desinfetante,Limpeza,8.50,60
+105,Mouse Gamer,Eletronicos,89.90,45
+305,Pano Multiuso,Limpeza,4.99,100

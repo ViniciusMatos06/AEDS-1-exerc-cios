@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763720744 source:c:\users\vinic\documents\lista08aeds\lista que nao entrega\03\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
